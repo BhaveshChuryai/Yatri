@@ -16,8 +16,8 @@ export default {
           light: '#ff6e40'
         },
         ember: {
-          DEFAULT: '#ff5e00', // Neon Orange
-          light: '#ff8c00'
+          DEFAULT: '#ff6a00', // Deep Neon Orange
+          light: '#ff8c42'
         },
         gold: {
           DEFAULT: '#FCD34D', // Slight gold tint for important values
@@ -25,8 +25,8 @@ export default {
           muted: '#AA8A2E'
         },
         jade: '#00e676',
-        'yatri-text': '#E5E7EB', // Primary text
-        'yatri-muted': '#9CA3AF', // Secondary text
+        'yatri-text': '#E6EAF2', // Primary text
+        'yatri-muted': '#A0AEC0', // Secondary text
       },
       fontFamily: {
         display: ['Rajdhani', 'sans-serif'],

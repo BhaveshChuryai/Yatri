@@ -61,7 +61,8 @@ body::after {
 }
 
 .glass {
-  background: var(--surface);
+  background: linear-gradient(180deg, #141428 0%, #07070F 100%);
+  backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 28px;
 }
@@ -78,8 +79,8 @@ body::after {
 }
 
 .glass-hover:hover {
-  border-color: rgba(212, 175, 55, 0.25);
-  box-shadow: 0 0 40px rgba(212, 175, 55, 0.08),
+  border-color: rgba(255, 106, 0, 0.25);
+  box-shadow: 0 0 30px rgba(255, 106, 0, 0.15),
               inset 0 1px 0 rgba(255, 255, 255, 0.02);
 }
 
@@ -102,11 +103,11 @@ body::after {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #EA580C, #F97316);
+  background: linear-gradient(135deg, #FF6A00, #FF8C42);
   color: white;
   font-weight: 700;
-  box-shadow: 0 0 25px rgba(234, 88, 12, 0.45);
-  transition: all 0.2s ease;
+  box-shadow: 0 0 25px rgba(255, 106, 0, 0.4);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .btn-primary:hover {

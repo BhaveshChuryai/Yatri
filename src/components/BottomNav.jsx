@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Home, Navigation, Users, Bell, User, Plus } from 'lucide-react';
+import { Home, Navigation, Users, Bell, User, Plus, Train } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 /**
@@ -16,6 +16,7 @@ const BottomNav = () => {
 
   const navItems = [
     { label: 'Home', icon: Home, path: '/home' },
+    { label: 'Trains', icon: Train, path: '/local-trains' },
     { label: 'Routes', icon: Navigation, path: '/routes' },
     { label: 'Report', icon: Users, path: '/crowd-input' }, // This will be the center action on mobile ideally
     { label: 'Alerts', icon: Bell, path: '/alerts', badge: true },
